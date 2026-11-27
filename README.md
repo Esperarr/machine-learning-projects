@@ -1,4 +1,4 @@
-# Machine Learning Coursework Portfolio
+# Machine Learning Portfolio
 
 A curated collection of three machine learning course projects, prepared as an application portfolio. The projects progress from feature engineering and probabilistic classification to unsupervised learning and text-based ensemble models.
 
@@ -15,3 +15,4 @@ Each project includes source code and the original technical report. Datasets ar
 ## Scope
 
 The implementations emphasize algorithmic understanding, reproducible command-line experiments, evaluation design, and practical text/image feature pipelines. They are course projects and are presented for educational and portfolio purposes.
+
