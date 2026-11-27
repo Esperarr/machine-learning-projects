@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store
+
+# Experiment outputs and local datasets
+output/
+result/
+results/
+data/
+Exp3/
+*.json
+*.csv
+*.pth
+*.pt
