@@ -15,3 +15,10 @@ Exp3/
 *.csv
 *.pth
 *.pt
+
+# Explicit coursework dataset locations
+spam-classification/data/
+spam-classification/data.json
+mnist-kmeans/data/
+review-ensemble-learning/Exp3/
+review-ensemble-learning/*.csv

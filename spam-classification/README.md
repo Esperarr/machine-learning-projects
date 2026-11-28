@@ -12,7 +12,7 @@ A supervised email classification project built around a Naive Bayes model. The 
 
 ## Data layout
 
-Place the TREC 2006 public corpus under `data/trec06p/` with its `data/` and `label/index` subdirectories. The corpus is not included in this repository.
+Place the TREC 2006 corpus under `data/trec06p/` with its `data/` and `label/index` subdirectories. The corpus is not included in this repository; check the dataset's terms before redistributing a copy.
 
 ## Run
 
