@@ -1,6 +1,7 @@
 # Machine Learning Projects
 
-Three applied machine learning projects covering spam classification, MNIST clustering, and ensemble learning for review text.
+Three applied machine learning projects covering spam classification, MNIST
+clustering, and ensemble learning for review text.
 
 ## Projects
 
@@ -10,6 +11,4 @@ Three applied machine learning projects covering spam classification, MNIST clus
 | [`mnist-kmeans`](mnist-kmeans/) | K-Means, Euclidean/Manhattan/Cosine distance, initialization comparison, clustering metrics | From-scratch MNIST clustering implementation |
 | [`review-ensemble-learning`](review-ensemble-learning/) | TF-IDF, decision trees, SVMs, bagging, classification/regression evaluation | Configurable review-text ensemble pipeline |
 
-## Scope
-
-The implementations emphasize algorithmic understanding, reproducible command-line experiments, evaluation design, and practical text/image feature pipelines. 
+Each project README lists its input data, dependencies, and run commands.

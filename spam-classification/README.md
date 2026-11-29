@@ -1,6 +1,8 @@
 # Spam Classification with Feature Engineering
 
-A supervised email classification project built around a Naive Bayes model. The pipeline parses raw email messages, extracts token and metadata features, and compares a basic bag-of-words representation with configurable advanced features.
+A supervised email classifier built around a Naive Bayes model. The pipeline
+parses raw email messages, extracts token and metadata features, and compares a
+basic bag-of-words representation with configurable advanced features.
 
 ## Features
 

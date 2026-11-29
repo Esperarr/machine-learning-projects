@@ -1,6 +1,8 @@
 # Review Text Ensemble Learning
 
-A text-learning pipeline for review data that supports both classification and regression. It combines TF-IDF representations with decision-tree and SVM base estimators, then compares them with a from-scratch bagging ensemble.
+A text-learning pipeline for review data that supports classification and
+regression. It combines TF-IDF features with decision-tree and SVM estimators,
+then compares them with a from-scratch bagging ensemble.
 
 ## Pipeline
 
